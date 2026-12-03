@@ -1,0 +1,18 @@
+{
+  "version": "2.6.2",
+  "release_version": "1.0",
+  "released_at": "2026-12-03",
+  "summary": {
+    "title": "TicketVault Threat Model",
+    "owner": "yorgelis bautista",
+    "description": "TicketVault is an online event-ticketing platform that allows customers to purchase tickets and organizers to manage events, sales, and payouts.",
+    "id": 0
+  },
+  "detail": {
+    "contributors": [],
+    "diagrams": [],
+    "diagramTop": 1,
+    "reviewer": "jane doe",
+    "threatTop": 0
+  }
+}
